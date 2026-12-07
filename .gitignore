@@ -1,0 +1,16 @@
+# Doom game data - not included in repository
+*.wad
+*.WAD
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
