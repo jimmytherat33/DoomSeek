@@ -123,3 +123,10 @@ This is an alpha release. Some features are rough or incomplete.
 
 - Doom and its game data remain the property of their rights holders. Use WADs you own or a free WAD such as Freedoom.
 - Made by **Evan Zim**.
+
+---
+
+## Tested Successfully
+
+DoomSeek has been tested successfully with the **first episode of Doom 1**. The opening levels load cleanly, run smoothly, and play through from start to finish — doors, platforms, traps, monster pathfinding, and enemy AI all respond as expected.
+
